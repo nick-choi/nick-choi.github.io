@@ -17,6 +17,7 @@ description: nickchoi의 작업실
 
 ## 개발하자
 ### [Unity](/develop/unity) 이야기
+### [Blender](/develop/blender) 이야기
 
 ### Codex 함 써봤다.
 #### [Codex-Blender](/develop/codex-blender-workflow)
